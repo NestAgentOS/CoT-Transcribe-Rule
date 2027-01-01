@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "hasNativeSummary": false,
+  "outputTokens": 1500,
+  "reasoningTokens": 1261,
+  "request": "Compare the monthly sales reports. Which region improved the most?",
+  "phases": [
+    { "id": "list", "waitMs": 1450, "generationMs": 0, "action": "List published reports.", "result": "April and May are available." },
+    { "id": "apr", "waitMs": 720, "generationMs": 0, "action": "Read April totals.", "result": "East: 210. West: 160." },
+    { "id": "may", "waitMs": 420, "generationMs": 0, "action": "Read May totals.", "result": "East: 240. West: 205." },
+    { "id": "delta", "waitMs": 7670, "generationMs": 50, "action": "Compare absolute changes by region.", "result": "East: +30. West: +45." },
+    { "id": "check", "waitMs": 1020, "generationMs": 0, "action": "Check reporting units.", "result": "Both reports count orders." },
+    { "id": "reply", "waitMs": 4620, "generationMs": 0, "action": "West improved the most, with 45 additional orders versus 30 for East." }
+  ]
+}
